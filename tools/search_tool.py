@@ -1,0 +1,1 @@
+def google_search(q): return []

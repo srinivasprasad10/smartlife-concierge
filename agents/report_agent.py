@@ -1,0 +1,1 @@
+class ReportAgent: pass
